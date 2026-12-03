@@ -1,41 +1,41 @@
 # E-Commerce Final Project
 
-مشروع التخرج الخاص بمادة الويب — فريق مكون من **7 أفراد** مقسمين لمجموعات ثنائية/ثلاثية (مفيش حد يشتغل لوحده).
+Web Development Final Project — A **7-member team** organized into pairs/a trio (nobody works alone).
 
-## هيكل المشروع (Folder Structure)
+## Project Structure
 
 ```text
 E-Commerce-Final-Project/
-├── index.html              # Home Page
-├── pages/                  # باقي صفحات الموقع
-│   ├── signin.html         # Sign In Page
-│   ├── signup.html         # Sign Up Page
-│   ├── products.html       # View Products Page
-│   ├── product-details.html# Product Details Page
-│   ├── cart.html           # My Cart Page
-│   └── profile.html        # My Profile Page
-├── css/                    # ملفات الـ CSS
-├── images/                 # الصور والـ Assets
-├── team.txt                # بيانات الـ 7 أعضاء ودور كل فرد بالضبط
+├── index.html               # Home Page
+├── pages/                   # Application pages
+│   ├── signin.html          # Sign In Page
+│   ├── signup.html          # Sign Up Page
+│   ├── products.html        # View Products Page
+│   ├── product-details.html # Product Details Page
+│   ├── cart.html            # My Cart Page
+│   └── profile.html         # My Profile Page
+├── css/                     # Stylesheets
+├── images/                  # Images and assets
+├── team.txt                 # 7 members' names, IDs, and assigned pages/files
 └── README.md
 ```
 
-## توزيع الشغل (Pairs & Trio — مفيش حد لوحده)
+## Team Distribution (Pairs & Trio)
 
-- **المجموعة الأولى (2 أفراد):** Setup + Shared Navbar & Footer + Home Page (`index.html`) + تجميع الـ Repo
-- **المجموعة الثانية (2 أفراد):** Sign In Page + Sign Up Page + مراجعة `team.txt` وقواعد الكود
-- **المجموعة الثالثة (3 أفراد):** View Products Pages (`products.html`, `product-details.html`) + My Cart (`cart.html`) + My Profile (`profile.html`)
+- **Pair 1 (2 members):** Project Setup + Shared Navbar & Footer + Home Page (`index.html`) + Final Integration
+- **Pair 2 (2 members):** Sign In Page + Sign Up Page + `team.txt` & Code Compliance Audit
+- **Trio 3 (3 members):** View Products Pages (`products.html`, `product-details.html`) + My Cart (`cart.html`) + My Profile (`profile.html`)
 
-## قواعد مهمة جدًا قبل كتابة أي كود
+## Project Guidelines
 
-1. **ممنوع استخدام الـ AI تمامًا** في كتابة الكود (التزامًا بتعليمات المعيد).
-2. استخدام الأدوات والطرق المشروحة في السكشن والموجودة على GitHub المعيد فقط.
-3. **الـ Shared Navbar و الـ Shared Footer** لازم يكونوا موجودين في كل الصفحات.
-4. لو احتجت تضيف حاجة زيادة في الـ CSS مش موجودة في السكشن، اكتب جنبها كومنت بالعربي `/* ... */` يشرح بتعمل إيه وليه احتجتها.
-5. **ممنوع وضع أي كومنتات تانية** في ملفات الـ HTML أو الـ CSS غير الحالة اللي فوق.
-6. تحديث ملف `team.txt` ببيانات كل عضو ثلاثي عربي وإنجليزي والـ ID والصفحات/الملفات اللي اشتغل عليها بالضبط.
+1. **No AI usage is allowed** when writing project code.
+2. Only use HTML/CSS techniques covered in the sections and the instructor's GitHub repo.
+3. **Shared Navbar and Shared Footer** must be included on every page.
+4. Any extra CSS property/rule not covered in the section must include an Arabic comment (`/* ... */`) next to it explaining what it does and why it was needed.
+5. **No other comments** are allowed anywhere else in HTML or CSS files.
+6. Update `team.txt` with every member's 3-part Arabic name, 3-part English name, university ID, and the exact pages/parts/files they worked on.
 
-## التسليم (Deadline)
+## Submission Deadline
 
-- **الموعد النهائي:** يوم السبت **12/12 الساعة 12:00 الضهر**.
-- تسجيل التيم على موقع الـ SRS ورفع فولدر المشروع مضغوط كـ `.zip`.
+- **Deadline:** Saturday **12/12 at 12:00 PM**.
+- Register the team on the SRS website and upload the project folder as a `.zip` archive.
