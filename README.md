@@ -26,6 +26,17 @@ E-Commerce-Final-Project/
 - **Pair 2 (2 members):** Sign In Page + Sign Up Page + `team.txt` & Code Compliance Audit
 - **Trio 3 (3 members):** View Products Pages (`products.html`, `product-details.html`) + My Cart (`cart.html`) + My Profile (`profile.html`)
 
+## Color Palette (Cool Blues)
+
+Use this unified color palette across all pages:
+
+| Color Name | Hex Code | Suggested Usage |
+|---|---|---|
+| **Deep Aqua** | `#003B46` | Navbar, Footer, primary headings, dark text |
+| **Ocean** | `#07575B` | Primary buttons, active links, main accents |
+| **Wave** | `#66A5AD` | Hover states, secondary buttons, borders, badges |
+| **Seafoam** | `#C4DFE6` | Light section backgrounds, cards, subtle highlights |
+
 ## Project Guidelines
 
 1. **No AI usage is allowed** when writing project code.
