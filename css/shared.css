@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #003B46;
+    background-color: #C4DFE6;
+    line-height: 1.6;
+    margin: 0;
+}
+
+#site-header {
+    background-color: #003B46;
+    color: white;
+    padding: 18px 20px;
+    text-align: center;
+}
+
+.brand-link {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.brand-tagline {
+    color: #C4DFE6;
+    font-size: 14px;
+    margin: 4px auto;
+    margin-bottom: 14px;
+}
+
+#main-nav {
+    margin: 10px auto;
+}
+
+.nav-link {
+    display: inline-block; /* لعرض روابط شريط التنقل بجانب بعضها في سطر واحد مع قبول المسافات الداخلية والخارجية بشكل سليم */
+    color: white;
+    background-color: #07575B;
+    text-decoration: none;
+    padding: 8px 16px;
+    margin: 4px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#main-nav > .active {
+    background-color: #66A5AD;
+    color: #003B46;
+}
+
+.nav-link:hover { /* :hover لتغيير لون الخلفية والنص عند مرور الماوس على الرابط لتوضيح التفاعل */
+    background-color: #66A5AD;
+    color: #003B46;
+}
+
+#main-content {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 24px;
+    background-color: white;
+    border: 1px solid #66A5AD;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+h1, h2 {
+    color: #003B46;
+}
+
+.btn {
+    display: inline-block; /* لعرض الزر بحجم مناسب مع إمكانية التحكم في المسافات الداخلية دون أن يمتد بعرض الصفحة */
+    background-color: #07575B;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover { /* :hover لتغيير لون الزر عند وقوف الماوس عليه لتحسين تجربة المستخدم */
+    background-color: #66A5AD;
+    color: #003B46;
+}
