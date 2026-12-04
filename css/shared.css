@@ -34,7 +34,7 @@ body {
 }
 
 .nav-link {
-    display: inline-block; /* لعرض روابط شريط التنقل بجانب بعضها في سطر واحد مع قبول المسافات الداخلية والخارجية بشكل سليم */
+    display: inline-block; /* بتخلي اللينكات تيجي جنب بعض في سطر واحد وتقبل ال padding وال margin من فوق وتحت من غير ما تدخل في بعض */
     color: white;
     background-color: #07575B;
     text-decoration: none;
@@ -50,7 +50,7 @@ body {
     color: #003B46;
 }
 
-.nav-link:hover { /* :hover لتغيير لون الخلفية والنص عند مرور الماوس على الرابط لتوضيح التفاعل */
+.nav-link:hover { /* بتغير لون اللينك لما الماوس يقف عليه عشان المستخدم يحس انه زرار يتداس عليه */
     background-color: #66A5AD;
     color: #003B46;
 }
@@ -70,7 +70,7 @@ h1, h2 {
 }
 
 .btn {
-    display: inline-block; /* لعرض الزر بحجم مناسب مع إمكانية التحكم في المسافات الداخلية دون أن يمتد بعرض الصفحة */
+    display: inline-block; /* بتخلي الزرار ياخد حجم مناسب على قد الكلام وال padding بدل ما ياخد عرض الصفحة كله */
     background-color: #07575B;
     color: white;
     padding: 10px 18px;
@@ -81,7 +81,7 @@ h1, h2 {
     cursor: pointer;
 }
 
-.btn:hover { /* :hover لتغيير لون الزر عند وقوف الماوس عليه لتحسين تجربة المستخدم */
+.btn:hover { /* بتغير لون الزرار لما الماوس يقف عليه عشان يوضح التفاعل */
     background-color: #66A5AD;
     color: #003B46;
 }
@@ -113,7 +113,7 @@ h1, h2 {
     font-size: 14px;
 }
 
-.footer-links > a:hover { /* :hover لإبراز روابط التذييل وتسطيرها عند مرور الماوس عليها */
+.footer-links > a:hover { /* بتغير لون لينكات الفوتر وتحط تحتها خط لما الماوس يقف عليها */
     color: #66A5AD;
     text-decoration: underline;
 }
