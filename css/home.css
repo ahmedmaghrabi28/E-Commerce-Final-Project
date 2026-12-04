@@ -81,3 +81,84 @@
     color: #003B46;
     text-decoration: underline;
 }
+
+.product-card {
+    display: inline-block; /* بتخلي كروت المنتجات تيجي جنب بعض في صف واحد ويقبلوا width */
+    vertical-align: top; /* بتخلي الكروت كلها تبدأ من فوق على نفس السطر */
+    width: 214px;
+    background-color: white;
+    border: 1px solid #66A5AD;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 6px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.product-card > img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain; /* بتخلي الصورة كلها تبان جوه الطول الثابت من غير ما تتقص او تتمط عشان مقاسات الصور مختلفة */
+    background-color: white;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.product-card > h3 {
+    color: #003B46;
+    font-size: 17px;
+    min-height: 44px; /* بتثبت مساحة اسم المنتج عشان لو اسم نزل على سطرين الكروت تفضل بنفس الطول */
+    margin-bottom: 4px;
+}
+
+.product-category {
+    color: #07575B;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 4px 0;
+}
+
+.product-price {
+    color: #003B46;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.care-box {
+    background-color: #C4DFE6;
+    padding: 18px;
+    border-radius: 8px;
+    border: 1px solid #66A5AD;
+}
+
+.care-table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+    margin-bottom: 12px;
+}
+
+.care-table th, .care-table td {
+    border: 1px solid #66A5AD;
+    padding: 8px;
+    text-align: left;
+}
+
+.care-table thead th {
+    background-color: #003B46;
+    color: white;
+}
+
+.care-table caption {
+    font-weight: bold;
+    color: #003B46;
+    margin-bottom: 8px;
+}
+
+.care-note {
+    font-style: italic;
+    text-align: center;
+    margin: 10px 0;
+}
