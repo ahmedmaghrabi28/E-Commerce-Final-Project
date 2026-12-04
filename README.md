@@ -54,6 +54,13 @@ Use this unified color palette across all pages:
 5. **No other comments** are allowed anywhere else in HTML or CSS files.
 6. Update `team.txt` with every member's 3-part Arabic name, 3-part English name, university ID, and the exact pages/parts/files they worked on.
 
+## Git Workflow (No Direct Commits to `main`)
+
+1. **Do NOT work or push directly to the `main` branch.**
+2. Pull the latest `main` first, then create a new branch for your issue (as listed in the issue's **Where to Deliver** section, e.g., `feat/home-page`).
+3. Push your changes to your branch and open a **Pull Request (PR)** targeting `main` (include `Closes #<issue-number>` in the PR description).
+4. Wait for review and approval before merging into `main`.
+
 ## Submission Deadline
 
 - **Deadline:** Saturday **12/12 at 12:00 PM**.
