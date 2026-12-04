@@ -1,6 +1,14 @@
 # E-Commerce Final Project
 
-Web Development Final Project — A **7-member team** organized into pairs/a trio (nobody works alone).
+Web Development Final Project — An online **Gym & Fitness Store** e-commerce website selling gym products, built by a **7-member team** organized into pairs/a trio (nobody works alone).
+
+## Store Theme & Product Categories
+
+The website sells **gym and fitness products** (using dummy data), such as:
+- **Gym Equipment & Weights:** Dumbbells, kettlebells, resistance bands, jump ropes
+- **Gym Accessories:** Lifting belts, wrist wraps, gym gloves, gym bags, shaker bottles
+- **Gym Apparel:** Training t-shirts, hoodies, shorts, sportswear
+- **Supplements (Dummy Data):** Whey protein, creatine, pre-workout, electrolytes
 
 ## Project Structure
 
