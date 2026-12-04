@@ -1,0 +1,83 @@
+.hero-section {
+    background-color: #C4DFE6;
+    padding: 24px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.hero-section > h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 17px;
+    max-width: 700px;
+    margin: 0 auto;
+    margin-bottom: 18px;
+}
+
+.hero-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #07575B;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 18px;
+}
+
+.home-section {
+    margin-bottom: 32px;
+}
+
+.home-section > h2 {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.features-list > li {
+    margin-bottom: 8px;
+}
+
+.cards-row {
+    text-align: center;
+}
+
+.collection-card {
+    display: inline-block; /* لعرض بطاقات الأقسام الأربعة بجانب بعضها في نفس الصف مع التحكم في العرض والارتفاع */
+    vertical-align: top; /* لمحاذاة البطاقات من الأعلى على نفس المستوى رغم اختلاف طول الوصف */
+    width: 214px;
+    min-height: 185px; /* لتوحيد ارتفاع جميع بطاقات الأقسام الأربعة بحيث لا تبدو بطاقة أقصر من الأخرى */
+    background-color: #C4DFE6;
+    border: 1px solid #66A5AD;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 6px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.collection-card > h3 {
+    color: #003B46;
+    margin-bottom: 8px;
+}
+
+.collection-card > p {
+    font-size: 14px;
+    min-height: 68px; /* لتثبيت ارتفاع فقرة الوصف بحيث يظهر رابط العرض في نفس المستوى داخل كل البطاقات */
+    margin-bottom: 12px;
+}
+
+.card-link {
+    color: #07575B;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card-link:hover { /* :hover لتسطير الرابط وتغيير لونه عند مرور الماوس عليه لتوضيح إمكانية الضغط */
+    color: #003B46;
+    text-decoration: underline;
+}
