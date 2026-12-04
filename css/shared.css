@@ -85,3 +85,51 @@ h1, h2 {
     background-color: #66A5AD;
     color: #003B46;
 }
+
+#site-footer {
+    background-color: #003B46;
+    color: #C4DFE6;
+    text-align: center;
+    padding: 24px 20px;
+}
+
+.footer-title {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.footer-links {
+    margin: 12px 0;
+}
+
+.footer-links > a {
+    color: #C4DFE6;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+.footer-links > a:hover { /* :hover لإبراز روابط التذييل وتسطيرها عند مرور الماوس عليها */
+    color: #66A5AD;
+    text-decoration: underline;
+}
+
+.footer-contact {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.footer-contact > a {
+    color: #66A5AD;
+    text-decoration: none;
+}
+
+.footer-copy {
+    font-size: 13px;
+    color: #66A5AD;
+    margin: 12px 0;
+}
