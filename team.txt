@@ -1,44 +1,50 @@
 Team Members (7 Members)
 ========================
 
+Pair 1
+------
 1.
-Arabic Name (3 parts): 
-English Name (3 parts): 
-ID: 
-Worked On (Pages / Parts / Files): 
+Arabic Name: أحمد محمد أحمد عبد الحافظ
+English Name: Ahmed Mohamed Ahmed Abdalhafez
+ID: 512400062
+Worked On: Issue #1 (Shared Navbar & Base CSS), Issue #2 (Home Page: Hero Section, Features List, Collection Cards & Images), Issue #6 (Final Integration) — index.html, css/shared.css, css/home.css, images/
 
 2.
-Arabic Name (3 parts): 
-English Name (3 parts): 
-ID: 
-Worked On (Pages / Parts / Files): 
+Arabic Name: نور محمد السيد محمد
+English Name: Nour Mohamed Elsayed Mohamed
+ID: 512497804
+Worked On: Issue #1 (Shared Footer & Footer CSS), Issue #2 (Home Page: Featured Gym Wear & Fabric Care Table), Issue #6 (PR Review & Integration) — index.html, css/shared.css, css/home.css
 
+Pair 2
+------
 3.
-Arabic Name (3 parts): 
-English Name (3 parts): 
-ID: 
-Worked On (Pages / Parts / Files): 
+Arabic Name: إسماعيل أحمد عويس حسين
+English Name: Ismail Ahmed Ewais Hussain
+ID: 512497407
+Worked On: Issue #3 (Sign In & Sign Up Pages), Issue #5 (team.txt & Code Compliance Audit) — pages/signin.html, pages/signup.html, css/account.css, team.txt
 
 4.
-Arabic Name (3 parts): 
-English Name (3 parts): 
-ID: 
-Worked On (Pages / Parts / Files): 
+Arabic Name: عمر عبدالله خميس محمد
+English Name: Omar Abdullah Khamis Mohamed
+ID: 512400751
+Worked On: Issue #3 (Sign In & Sign Up Pages), Issue #5 (team.txt & Code Compliance Audit) — pages/signin.html, pages/signup.html, css/account.css, team.txt
 
+Trio 3
+------
 5.
-Arabic Name (3 parts): 
-English Name (3 parts): 
-ID: 
-Worked On (Pages / Parts / Files): 
+Arabic Name: جومانا معتز ابو بكر صديق
+English Name: Jumana moutaz abou baker sdeak
+ID: 512497483
+Worked On: Issue #4 (View Products, Product Details, My Cart & My Profile Pages) — pages/products.html, pages/product-details.html, pages/product-details-shorts.html, pages/product-details-hoodie.html, pages/product-details-bag.html, pages/cart.html, pages/profile.html, css/product-details.css, css/account.css
 
 6.
-Arabic Name (3 parts): 
-English Name (3 parts): 
-ID: 
-Worked On (Pages / Parts / Files): 
+Arabic Name: احمد محمد تمام علي
+English Name: Ahmed Mohamed Tamam
+ID: 512496111
+Worked On: Issue #4 (View Products, Product Details, My Cart & My Profile Pages) — pages/products.html, pages/product-details.html, pages/product-details-shorts.html, pages/product-details-hoodie.html, pages/product-details-bag.html, pages/cart.html, pages/profile.html, css/product-details.css, css/account.css
 
 7.
-Arabic Name (3 parts): 
-English Name (3 parts): 
-ID: 
-Worked On (Pages / Parts / Files): 
+Arabic Name: احمد محمد طوسون محمد
+English Name: Ahmed mohamed toson mohamed
+ID: 512496119
+Worked On: Issue #4 (View Products, Product Details, My Cart & My Profile Pages) — pages/products.html, pages/product-details.html, pages/product-details-shorts.html, pages/product-details-hoodie.html, pages/product-details-bag.html, pages/cart.html, pages/profile.html, css/product-details.css, css/account.css
