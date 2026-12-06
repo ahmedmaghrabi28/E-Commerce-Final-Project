@@ -1,0 +1,31 @@
+.form-box {
+    max-width: 460px;
+    margin: 0 auto;
+    background-color: #C4DFE6;
+    border: 1px solid #66A5AD;
+    border-radius: 8px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.form-row {
+    margin-bottom: 14px;
+}
+
+.form-label {
+    display: inline-block; /* بتخلي اسم الخانة يقف جنب الانبوت في نفس السطر ويقبل عرض ثابت 100px */
+    width: 100px;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cart-total {
+    color: #003B46;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: right; /* بتجيب اجمالي السعر على اليمين تحت الجدول عشان يبان واضح */
+    margin: 10px 0;
+    margin-bottom: 16px;
+}
